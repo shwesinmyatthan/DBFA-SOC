@@ -64,14 +64,16 @@ On Windows run `scripts\run_quick_demo.bat` or, in PowerShell,
 Option 3: Browser with zero install. Click `Code`, then `Codespaces`, then
 `Create codespace on main`.
 
-First installation from a clone:
+After cloning, the runner installs the small CPU demo stack automatically:
 
 ```bash
 git clone https://github.com/shwesinmyatthan/DBFA-SOC.git
 cd DBFA-SOC
-pip install -r requirements.txt
 bash scripts/run_quick_demo.sh
 ```
+
+On Windows use `scripts\run_quick_demo.bat`. Full evaluation dependencies
+remain in `requirements.txt`.
 
 The demo needs no raw datasets and completes on CPU in under 15 seconds.
 

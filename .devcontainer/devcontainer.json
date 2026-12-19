@@ -1,7 +1,7 @@
 {
   "name": "DBFA-SOC CPU Verification",
-  "image": "mcr.microsoft.com/devcontainers/python:3.11",
-  "postCreateCommand": "python -m pip install --user -r requirements.txt",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-demo.txt",
   "customizations": {
     "vscode": {
       "extensions": [

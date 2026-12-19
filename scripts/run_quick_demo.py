@@ -4,8 +4,14 @@ import json
 import time
 from pathlib import Path
 
-import numpy as np
-import torch
+try:
+    import numpy
+    import scipy
+    import torch
+except ImportError:
+    print("Fix: pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-demo.txt or bash scripts/run_quick_demo.sh")
+    raise SystemExit(1)
+
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
