@@ -1,0 +1,9 @@
+{
+  "bundle_integrity": "31/31",
+  "holdout_label_reads": 0,
+  "stream_fps": 95.53,
+  "burst_q64_fps": 1459.45,
+  "burst_q256_fps": 1514.38,
+  "hotswap_pairs": 64,
+  "pcap_flows": 60
+}

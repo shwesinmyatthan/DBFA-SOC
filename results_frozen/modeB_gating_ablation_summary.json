@@ -1,0 +1,8 @@
+{
+  "dataset": "CICIDS2017",
+  "ablation": "mode B gating disabled",
+  "macro_f1_pct": 74.1,
+  "mode_b_benign_fpr_pct": 0.41,
+  "silent_missed_attacks": 21,
+  "holdout_label_reads": 0
+}

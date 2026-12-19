@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install Python Dependencies",
+      "type": "shell",
+      "command": "python -m pip install -r requirements.txt",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run DBFA-SOC Quick Demo",
+      "type": "shell",
+      "command": "python scripts/run_quick_demo.py",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Verify SHA-256 Manifests",
+      "type": "shell",
+      "command": "python scripts/verify_manifests.py",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}

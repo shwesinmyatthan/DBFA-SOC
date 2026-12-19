@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this artifact, please cite the associated manuscript.
+title: DBFA-SOC A Leakage-Audited Two-Tier Edge-to-SOC Intrusion Detection Architecture
+authors:
+  - family-names: Myat Than
+    given-names: Shwe Sin
+    affiliation: NETsys Research Lab, University of Information Technology, Yangon
+  - family-names: Maw
+    given-names: Aung Htein
+    affiliation: NETsys Research Lab, University of Information Technology, Yangon
+year: 2026
+version: 1.0.0
+doi: "10.5281/zenodo.25412139"
+repository-code: "https://github.com/shwesinmyatthan/DBFA-SOC"
+license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25412138"
+    description: Concept DOI for all versions

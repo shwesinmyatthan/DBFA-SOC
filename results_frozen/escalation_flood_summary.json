@@ -1,0 +1,11 @@
+{
+  "cicids_b256_knee_pct": 15.38,
+  "cicids_q64_knee_pct": 11.31,
+  "unsw_q256_knee_pct": 9.67,
+  "legacy_silent_drop_pct_cicids": 68.33,
+  "legacy_silent_drop_pct_unsw": 61.23,
+  "failsafe_silent_drop_pct": 0.0,
+  "failsafe_total_accounted": 30000,
+  "failsafe_overflow_fallback_count": 0,
+  "holdout_label_reads": 0
+}

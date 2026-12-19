@@ -1,0 +1,6 @@
+{
+  "unsw_overlap_pct": 0.0,
+  "cicids2017_overlap_pct": 0.1,
+  "method": "SHA-256 exact row deduplication before split",
+  "holdout_label_reads": 0
+}

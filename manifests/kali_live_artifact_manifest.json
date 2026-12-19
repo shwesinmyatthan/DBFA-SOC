@@ -1,0 +1,64 @@
+{
+  "bundle_before": "31/31",
+  "bundle_after": "31/31",
+  "holdout_label_reads": 0,
+  "entries": {
+    "dbfa_soc_server.py": {
+      "sha256": "e75a1cab633ac932d3fe213aff4216c99f5a55fe7f07ef5d1e04054539fde6c4",
+      "bytes": 9709
+    },
+    "dbfa_edge_sensor.py": {
+      "sha256": "3dd0ea776ebd2c495b2eb2ee517f61df9a32ed3511c58cb82ebeefaf8228f304",
+      "bytes": 13604
+    },
+    "dbfa_edge_sensor_failsafe.py": {
+      "sha256": "9324f4b281b9e6638fbf8c712e2c354cc3733e100eb7694b78c787ae574aae45",
+      "bytes": 14194
+    },
+    "dbfa_soc_dashboard.py": {
+      "sha256": "fbfdaa659f188e553095edce5e4bdd2c5d2e98fe53fdc78712131a82238a88ac",
+      "bytes": 12076
+    },
+    "bench_hotswap_n100.py": {
+      "sha256": "5407cb3b41f383ee5bd5bd416c8b5e412389a6e7c18906dab11bc68e4a6c24b0",
+      "bytes": 2561
+    },
+    "pathb_phase1_run.py": {
+      "sha256": "14a2b8a97557bcefaf9f1c9a29964925702fa94a8074d3e7932d4bf9450f3d32",
+      "bytes": 9754
+    },
+    "pathB_live_results/hotswap_n100_report.json": {
+      "sha256": "d05053aea7657b5c223d29674aef72d45ef1c96dfc5e08d12295c5f1fa22196d",
+      "bytes": 343
+    },
+    "pathB_live_results/failsafe_burst_q64_report.json": {
+      "sha256": "76498e71f7c06be3135d6057c0beb194964dd0762b1e140b662d32a9e8252388",
+      "bytes": 747
+    },
+    "pathB_live_results/soc_server_live.log": {
+      "sha256": "8b77eca04fb14ea76bb6e3d7e020fd9d5f5cf18ad0a25ece340a3df8220e953a",
+      "bytes": 256380
+    },
+    "pathB_live_results/edge_failsafe_burst.log": {
+      "sha256": "b68f76009f01893bff58fefafd24c6cbcf325f2e76fb7cdc7712d605e99bba85",
+      "bytes": 6990
+    },
+    "pathB_live_results/hotswap_n100_bench.log": {
+      "sha256": "d05053aea7657b5c223d29674aef72d45ef1c96dfc5e08d12295c5f1fa22196d",
+      "bytes": 343
+    },
+    "pathB_live_results/overflow_stress.log": {
+      "sha256": "9bf74d45513673c356619965a2ed773f120a9b6457a16fdd78cbf192633be37e",
+      "bytes": 362
+    },
+    "logs/edge_verdicts.jsonl": {
+      "sha256": "1a775e24ece0ffcbb0138531b765757ee99ccaa9dc7ec8327a0d2401ea2d34fe",
+      "bytes": 288195
+    },
+    "logs/soc_alerts.jsonl": {
+      "sha256": "1030a2213e4123ffbcf1893c9656ee0585ea612accd12807492e4553a45592ed",
+      "bytes": 1734
+    }
+  },
+  "n_entries": 14
+}

@@ -1,0 +1,10 @@
+{
+  "dataset": "CICIDS2017",
+  "mode_a_anchored_cascade": true,
+  "escalation_rate_pct": 4.83,
+  "mode_a_benign_fpr_pct": 0.0617,
+  "mode_b_benign_fpr_pct": 0.18,
+  "macro_f1_pct": 79.48,
+  "silent_missed_attacks": 9,
+  "holdout_label_reads": 0
+}
