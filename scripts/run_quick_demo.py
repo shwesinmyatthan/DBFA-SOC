@@ -5,7 +5,7 @@ import time
 from pathlib import Path
 
 try:
-    import numpy
+    import numpy as np
     import scipy
     import torch
 except ImportError:
