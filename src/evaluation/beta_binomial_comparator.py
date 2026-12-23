@@ -1,4 +1,4 @@
-"""Exact finite-sample Beta-Binomial overshoot comparator (Remark 1)."""
+"""Exact finite-sample Beta-Binomial overshoot verifier (Remark 1). Not a full bundle evaluator."""
 from scipy.stats import betabinom
 
 

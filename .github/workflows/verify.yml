@@ -14,3 +14,5 @@ jobs:
           python-version: "3.11"
       - name: Verify demo with automatic bootstrap
         run: bash scripts/run_quick_demo.sh
+      - name: Run unit tests
+        run: pytest -v tests/

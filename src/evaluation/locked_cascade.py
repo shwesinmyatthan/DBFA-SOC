@@ -1,4 +1,4 @@
-"""Locked joint cascade evaluator skeleton for frozen holdout bundles."""
+"""Frozen summary loader for the locked joint cascade. Not a full bundle evaluator."""
 import json
 
 

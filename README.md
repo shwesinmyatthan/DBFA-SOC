@@ -77,13 +77,19 @@ remain in `requirements.txt`.
 
 The demo needs no raw datasets and completes on CPU in under 15 seconds.
 
+Python 3.10+ is supported (CI: 3.11, Codespaces: 3.12, manuscript CPU
+benchmark harness: 3.14.3).
+
+Python 3.10+ is supported (CI: 3.11, Codespaces: 3.12, manuscript CPU
+benchmark harness: 3.14.3).
+
 ## Headline Results
 
 | Result | Value |
 |---|---|
-| Standalone CICIDS2017 Mode A benign FPR | 0.0617 percent |
+| Mode A Cascade / Standalone benign FPR | 0.0617 percent |
 | Standalone UNSW Mode A macro F1 | 63.26 percent |
-| Locked Joint Cascade macro F1 | 79.48 percent |
+| Mode B (Mode-A-Anchored Cascade) | 79.48 percent F1, 0.1800 percent FPR |
 | Locked Joint Cascade escalation rate | 4.83 percent |
 | Deduplication overlap UNSW and CICIDS2017 | 0.00 percent and 0.10 percent |
 | CPU bounded queue speedup | 3.78x to 4.19x |
@@ -94,6 +100,20 @@ The demo needs no raw datasets and completes on CPU in under 15 seconds.
 ![Escalation-Flood Resilience](assets/Fig9_Escalation_Flood_Resilience.png)
 
 ![Live Kali Linux SOC Operator Console](assets/FigS3_Kali_Live_SOC_Console.png)
+
+
+## Results Traceability
+
+| Headline metric | Source |
+|---|---|
+| 0.0617 percent Mode A FPR, 4.83 percent escalation | `results_frozen/locked_cascade_holdout_summary.json` and manuscript Table 4 |
+| 79.48 percent F1, 0.1800 percent Mode B FPR, 9 silent misses | `results_frozen/locked_cascade_holdout_summary.json` and manuscript Table 4 |
+| 0.00 percent UNSW and 0.10 percent CICIDS2017 dedup overlap | `results_frozen/dedup_provenance_summary.json` and Supplement Table S4 |
+| 0.7429 percent and 6.2074 percent overshoot | `src/evaluation/beta_binomial_comparator.py` and Remark 1 |
+| 15.38 percent, 11.31 percent, 9.67 percent flood knees | `src/evaluation/flood_saturation.py` and Eq. (5) |
+| 3.78x to 4.19x speedup, 18.1x to 116.5x XAI speedup | `results_frozen/escalation_flood_summary.json` and manuscript Table 7 |
+| 1,462.71 flows per second, 0.3134 ms hot swap P50 | `results_frozen/kali_live_benchmark_summary.json` and manuscript Table 9 |
+| 31 file bundle integrity per dataset | `manifests/` and Zenodo 10.5281/zenodo.25412139 |
 
 ## Full 62-File Frozen Bundles
 

@@ -1,4 +1,4 @@
-"""Exact SHA-256 row deduplication audit helper."""
+"""SHA-256 row digest helper for deduplication provenance audits. Not a full bundle evaluator."""
 import hashlib
 
 

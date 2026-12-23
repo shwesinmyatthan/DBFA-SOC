@@ -7,3 +7,5 @@ xgboost>=2.0
 catboost>=1.2
 shap>=0.42
 jupyter>=1.0
+psutil>=5.9
+scapy>=2.5

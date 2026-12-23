@@ -36,7 +36,7 @@ LOG = HERE / "logs" / "edge_verdicts.jsonl"
 LOG.parent.mkdir(parents=True, exist_ok=True)
 Q_MAX = 64
 FLUSH_MS = 100
-TAU_E = 0.85
+TAU_E = 0.003715
 
 
 class EdgeSensor:

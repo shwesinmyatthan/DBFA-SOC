@@ -1,6 +1,6 @@
 {
   "unsw_overlap_pct": 0.0,
   "cicids2017_overlap_pct": 0.1,
-  "method": "SHA-256 exact row deduplication before split",
+  "method": "SHA-256 exact row deduplication on post-transform prepared feature vectors plus label before split (Supplement Table S4)",
   "holdout_label_reads": 0
 }
